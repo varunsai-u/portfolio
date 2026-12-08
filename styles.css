@@ -235,6 +235,8 @@ nav.top {
 }
 
 .menu .cta:hover {
+  background: var(--indigo);
+  color: var(--indigo-ink);
   opacity: 0.92;
   transform: translateY(-1px);
 }

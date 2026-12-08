@@ -60,32 +60,6 @@
     });
   }
 
-  // 4. Resume summary modal
-  const resumeModal = document.getElementById('resumeModal');
-  const rmClose = document.getElementById('rmClose');
-  const printBtn = document.getElementById('printPortfolioBtn');
-
-  ['openResumeNav', 'openResumeHero'].forEach((id) => {
-    const trigger = document.getElementById(id);
-    if (trigger && resumeModal) {
-      trigger.addEventListener('click', () => resumeModal.showModal());
-    }
-  });
-
-  if (rmClose && resumeModal) {
-    rmClose.addEventListener('click', () => resumeModal.close());
-    resumeModal.addEventListener('click', (e) => {
-      if (e.target === resumeModal) resumeModal.close();
-    });
-  }
-
-  if (printBtn) {
-    printBtn.addEventListener('click', () => {
-      if (resumeModal && resumeModal.open) resumeModal.close();
-      window.print();
-    });
-  }
-
   // 4. Contact form validation + mailto composer
   if (form && fstatus) {
     form.addEventListener('submit', (e) => {
